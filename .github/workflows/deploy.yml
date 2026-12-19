@@ -27,7 +27,7 @@ jobs:
     # C-3: Lighthouse 워크플로우의 [lighthouse] prefix 커밋이면 deploy 트리거 루프 차단
     # head_commit 은 push 이벤트에서만 존재 — schedule/workflow_dispatch 는 null 평가 → if 통과
     if: ${{ !startsWith(github.event.head_commit.message, '[lighthouse]') && !startsWith(github.event.head_commit.message, '[skip ci]') }}
-    runs-on: ubuntu-latest
+    runs-on: ubuntu-24.04
     steps:
       - name: Checkout
         uses: actions/checkout@v6
@@ -73,7 +73,7 @@ jobs:
 
   deploy:
     needs: build
-    runs-on: ubuntu-latest
+    runs-on: ubuntu-24.04
     environment:
       name: github-pages
       url: ${{ steps.deployment.outputs.page_url }}
