@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AI Subtitle Player 개인정보처리방침 · Privacy Policy</title>
+<meta name="robots" content="index, follow">
+<style>
+  :root { color-scheme: light dark; }
+  body { font-family: system-ui, -apple-system, "Segoe UI", "Noto Sans KR", sans-serif; line-height: 1.7; max-width: 760px; margin: 0 auto; padding: 32px 20px 64px; }
+  h1 { font-size: 1.6rem; margin-bottom: 0.2rem; }
+  h2 { font-size: 1.2rem; margin-top: 2rem; border-bottom: 1px solid #8884; padding-bottom: 0.3rem; }
+  h3 { font-size: 1.02rem; margin-top: 1.4rem; }
+  .meta { color: #888; font-size: 0.92rem; }
+  nav a { margin-right: 1rem; }
+  table { border-collapse: collapse; width: 100%; font-size: 0.94rem; }
+  th, td { border: 1px solid #8885; padding: 6px 8px; text-align: left; vertical-align: top; }
+  hr { margin: 3rem 0; border: none; border-top: 2px solid #8884; }
+</style>
+</head>
+<body>
+<nav><a href="#ko">한국어</a><a href="#en">English</a></nav>
+
+<section id="ko" lang="ko">
+<h1>AI Subtitle Player 개인정보처리방침</h1>
+<p class="meta">시행일: 2026년 12월 19일 · 앱 패키지: com.aisubtitle.player</p>
+
+<p>AI Subtitle Player(이하 「앱」)는 기기에 저장된 동영상을 재생하고, 기기 안에서 동작하는 AI 모델로 자막을 만들고 번역하는 앱입니다. 이 방침은 앱이 어떤 정보를 다루는지, 그 정보가 기기 밖으로 나가는 경우는 언제인지 설명합니다.</p>
+
+<h2>1. 기기 안에서만 처리하는 정보</h2>
+<p>다음 정보는 기기 안에서만 처리하고 개발자의 서버나 다른 곳으로 보내지 않습니다. 개발자는 서버를 운영하지 않습니다.</p>
+<ul>
+  <li>동영상·자막 파일, 동영상에서 추출한 음성, 화면 자막 인식(OCR) 결과</li>
+  <li>음성 인식·번역 결과와 생성한 자막 파일(기기의 「Download/AISubtitle」 폴더 또는 사용자가 고른 폴더에 저장)</li>
+  <li>재생 기록, 이어 보기 위치, 즐겨찾기, 자막 생성 작업 기록, 앱 설정</li>
+</ul>
+<p>이 정보는 앱을 삭제하거나 앱 데이터를 지우면 사라집니다. 생성한 자막 파일은 사용자가 지울 때까지 기기에 남습니다.</p>
+
+<h2>2. 기기 밖으로 나가는 정보</h2>
+<h3>2-1. AI 모델 다운로드 (Hugging Face)</h3>
+<p>사용자가 모델 관리 화면에서 모델을 받을 때 앱은 <code>huggingface.co</code> 에서 모델 파일을 내려받습니다. 이때 Hugging Face 서버는 일반적인 웹 요청처럼 기기의 IP 주소와 요청 정보를 받습니다. 앱은 계정·동영상·자막 같은 다른 정보를 보내지 않습니다. 자세한 내용은 <a href="https://huggingface.co/privacy">Hugging Face 개인정보처리방침</a>을 참고하세요.</p>
+
+<h3>2-2. 광고 (Google AdMob)</h3>
+<p>앱은 무료로 제공되며 Google AdMob 광고를 보여 줍니다. AdMob SDK 는 광고 제공·측정·부정 방지를 위해 다음 정보를 수집해 Google 로 보낼 수 있습니다.</p>
+<table>
+  <tr><th>항목</th><th>목적</th></tr>
+  <tr><td>광고 ID(Android 광고 ID), 앱 세트 ID</td><td>광고 제공·측정, 부정 방지</td></tr>
+  <tr><td>IP 주소(대략적인 위치 추정)</td><td>광고 제공, 부정 방지</td></tr>
+  <tr><td>앱 상호작용(앱 실행, 광고 노출·탭)</td><td>광고 측정, 분석</td></tr>
+  <tr><td>진단 정보(오류·성능)</td><td>SDK 안정성</td></tr>
+</table>
+<p>전송은 암호화(TLS)됩니다. 유럽 경제 지역·영국·스위스 사용자와 미국 일부 주 사용자에게는 Google 사용자 메시지 플랫폼(UMP)으로 동의를 받거나 선택권을 제공하며, 앱의 <b>설정 → 개인정보 → 개인정보 옵션</b>에서 언제든 바꿀 수 있습니다. 기기 설정에서 광고 ID 를 재설정하거나 삭제할 수도 있습니다. 자세한 내용은 <a href="https://policies.google.com/technologies/partner-sites">Google 파트너 사이트·앱의 데이터 사용</a>과 <a href="https://policies.google.com/privacy">Google 개인정보처리방침</a>을 참고하세요.</p>
+
+<h3>2-3. 화면 자막 인식 (Google ML Kit)</h3>
+<p>화면 자막 인식에 쓰는 Google ML Kit 는 앱에 들어 있어 이미지를 기기 안에서 처리하며 이미지를 Google 로 보내지 않습니다. 다만 ML Kit 는 SDK 품질 개선을 위해 기기·앱 정보, 성능 지표, API 사용 정보 같은 진단 정보를 Google 로 보낼 수 있습니다(<a href="https://developers.google.com/ml-kit/android-data-disclosure">ML Kit 데이터 공개</a>).</p>
+
+<h3>2-4. 문의·신고 메일</h3>
+<p>앱의 「문의하기」나 「자막 문제 신고」를 누르면 기기의 메일 앱이 열리고, 영상 이름·사용한 모델 이름·문제 자막 줄·앱 버전이 본문에 미리 채워집니다. 사용자가 직접 보내기 전에는 아무것도 전송되지 않으며, 보낸 메일은 문의 답변과 문제 해결에만 씁니다.</p>
+
+<h2>3. 앱이 요청하는 권한</h2>
+<table>
+  <tr><th>권한</th><th>용도</th></tr>
+  <tr><td>동영상 읽기(READ_MEDIA_VIDEO 등)</td><td>기기의 동영상 목록을 보여 주고 재생·자막 생성을 하기 위해. 파일은 기기 밖으로 나가지 않습니다.</td></tr>
+  <tr><td>알림</td><td>모델 다운로드·자막 생성 진행 상황 표시</td></tr>
+  <tr><td>인터넷</td><td>모델 다운로드, 광고</td></tr>
+  <tr><td>포그라운드 서비스</td><td>모델 다운로드와 자막 생성을 화면을 꺼도 이어 가기 위해</td></tr>
+</table>
+
+<h2>4. 아동</h2>
+<p>앱은 만 13세 미만 아동을 대상으로 하지 않으며, 아동의 개인정보를 알면서 수집하지 않습니다.</p>
+
+<h2>5. 보관과 삭제</h2>
+<p>개발자는 사용자 정보를 보관하지 않습니다. 기기의 정보는 앱 삭제·앱 데이터 삭제로 지울 수 있습니다. Google·Hugging Face 가 수집한 정보의 보관과 삭제는 각 회사의 방침을 따릅니다.</p>
+
+<h2>6. 방침 변경</h2>
+<p>방침이 바뀌면 이 페이지를 고치고 시행일을 바꿉니다.</p>
+
+<h2>7. 문의</h2>
+<p>개발자: jongcheol-pak · 이메일: <a href="mailto:jongcheol83@gmail.com">jongcheol83@gmail.com</a></p>
+</section>
+
+<hr>
+
+<section id="en" lang="en">
+<h1>AI Subtitle Player Privacy Policy</h1>
+<p class="meta">Effective date: December 19, 2026 · App package: com.aisubtitle.player</p>
+
+<p>AI Subtitle Player (the "App") plays videos stored on your device and creates and translates subtitles with AI models that run on the device. This policy explains what information the App handles and when any of it leaves your device.</p>
+
+<h2>1. Information processed only on your device</h2>
+<p>The following is processed only on your device and is never sent to the developer or anyone else. The developer does not run any server.</p>
+<ul>
+  <li>Video and subtitle files, audio extracted from videos, and on-screen text recognition (OCR) results</li>
+  <li>Speech recognition and translation results and the subtitle files you create (saved in the device's "Download/AISubtitle" folder or a folder you choose)</li>
+  <li>Playback history, resume positions, favorites, subtitle job history, and app settings</li>
+</ul>
+<p>This information is removed when you uninstall the App or clear its data. Subtitle files you create stay on the device until you delete them.</p>
+
+<h2>2. Information that leaves your device</h2>
+<h3>2-1. AI model downloads (Hugging Face)</h3>
+<p>When you download a model in the Models screen, the App downloads the file from <code>huggingface.co</code>. As with any web request, Hugging Face receives your IP address and request details. The App sends no other information such as accounts, videos, or subtitles. See the <a href="https://huggingface.co/privacy">Hugging Face Privacy Policy</a>.</p>
+
+<h3>2-2. Advertising (Google AdMob)</h3>
+<p>The App is free and shows Google AdMob ads. The AdMob SDK may collect and send the following to Google to serve and measure ads and prevent fraud.</p>
+<table>
+  <tr><th>Data</th><th>Purpose</th></tr>
+  <tr><td>Advertising ID (Android advertising ID), app set ID</td><td>Ad serving and measurement, fraud prevention</td></tr>
+  <tr><td>IP address (approximate location)</td><td>Ad serving, fraud prevention</td></tr>
+  <tr><td>App interactions (app launches, ad views and taps)</td><td>Ad measurement, analytics</td></tr>
+  <tr><td>Diagnostics (errors, performance)</td><td>SDK stability</td></tr>
+</table>
+<p>Data is encrypted in transit (TLS). For users in the EEA, the UK, Switzerland, and certain US states, consent or choices are offered through Google's User Messaging Platform (UMP), and you can change them at any time in <b>Settings → Privacy → Privacy options</b>. You can also reset or delete your advertising ID in your device settings. See <a href="https://policies.google.com/technologies/partner-sites">How Google uses information from sites or apps that use its services</a> and the <a href="https://policies.google.com/privacy">Google Privacy Policy</a>.</p>
+
+<h3>2-3. On-screen text recognition (Google ML Kit)</h3>
+<p>Google ML Kit, used for on-screen subtitle recognition, is bundled with the App and processes images on the device; images are not sent to Google. ML Kit may send diagnostic information such as device and app information, performance metrics, and API usage to Google to improve the SDK (<a href="https://developers.google.com/ml-kit/android-data-disclosure">ML Kit data disclosure</a>).</p>
+
+<h3>2-4. Contact and report emails</h3>
+<p>Tapping "Contact" or "Report a subtitle problem" opens your email app with the video name, model names, the problematic subtitle line, and the app version filled in. Nothing is sent until you send the email yourself, and emails are used only to answer and fix the reported problem.</p>
+
+<h2>3. Permissions</h2>
+<table>
+  <tr><th>Permission</th><th>Use</th></tr>
+  <tr><td>Read videos (READ_MEDIA_VIDEO, etc.)</td><td>To list, play, and create subtitles for videos on the device. Files never leave the device.</td></tr>
+  <tr><td>Notifications</td><td>To show model download and subtitle generation progress</td></tr>
+  <tr><td>Internet</td><td>Model downloads, ads</td></tr>
+  <tr><td>Foreground service</td><td>To keep model downloads and subtitle generation running with the screen off</td></tr>
+</table>
+
+<h2>4. Children</h2>
+<p>The App is not directed to children under 13 and does not knowingly collect personal information from children.</p>
+
+<h2>5. Retention and deletion</h2>
+<p>The developer stores no user information. Information on your device can be deleted by uninstalling the App or clearing its data. Information collected by Google or Hugging Face is retained and deleted under their own policies.</p>
+
+<h2>6. Changes</h2>
+<p>If this policy changes, this page and its effective date will be updated.</p>
+
+<h2>7. Contact</h2>
+<p>Developer: jongcheol-pak · Email: <a href="mailto:jongcheol83@gmail.com">jongcheol83@gmail.com</a></p>
+</section>
+</body>
+</html>
